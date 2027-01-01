@@ -1,7 +1,7 @@
 # Identity & Access Management (IAM) Lab: Automated RBAC & Joiner Provisioning in Microsoft Entra ID
 
 ## 📋 Project Overview
-This lab simulates an enterprise Identity and Access Management (IAM) environment for a 25-user organization spanning six departments (**Finance, Sales, HR, Marketing, IT, and Logistics**). 
+This lab simulates an enterprise Identity and Access Management (IAM) environment for a 25-user organization spanning 6 departments (**Finance, Sales, HR, Marketing, IT, and Logistics**). 
 
 Instead of manually assigning licenses and application permissions to individual employees, this project implements **Attribute-Based Access Control (ABAC)** and **Role-Based Access Control (RBAC)** in **Microsoft Entra ID** and **SharePoint Online**. User onboarding ("Joiner" provisioning), software licensing, and departmental file access are driven automatically by user attributes.
 
@@ -30,9 +30,10 @@ Instead of manually assigning licenses and application permissions to individual
 ## ⚙️ Implementation Steps
 
 ### 1. Dynamic Security Groups (Automated Sorting)
-Created six dynamic security groups in Microsoft Entra ID (`SG-Finance`, `SG-Sales`, `SG-HR`, `SG-Marketing`, `SG-IT`, `SG-Logistics`) configured to evaluate the `department` attribute automatically:
+Created 6 dynamic security groups in Microsoft Entra ID (`SG-Finance`, `SG-Sales`, `SG-HR`, `SG-Marketing`, `SG-IT`, `SG-Logistics`) configured to evaluate the `department` attribute automatically:
 ```text
-(user.department -eq "Finance")
+(user.department -eq "Finance") (user.department -eq "Sales") (user.department -eq "HR")
+
 ```
 
 ### 2. Group-Based Licensing (Automated Entitlements)
