@@ -30,7 +30,7 @@ Instead of manually assigning licenses and application permissions to individual
 ## ⚙️ Implementation Steps
 
 ### 1. Dynamic Security Groups (Automated Sorting)
-Created 6 dynamic security groups in Microsoft Entra ID (`SG-Finance`, `SG-Sales`, `SG-HR`, `SG-Marketing`, `SG-IT`, `SG-Logistics`) configured to evaluate the `department` attribute automatically:
+Created 6 dynamic security groups in Microsoft Entra ID (`Finance`, `Sales`, `HR`, `Marketing`, `IT`, `Logistics`) configured to evaluate the `department` attribute automatically:
 ```text
 (user.department -eq "Finance") (user.department -eq "Sales") (user.department -eq "HR")
 
